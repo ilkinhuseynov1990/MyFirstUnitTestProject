@@ -12,9 +12,9 @@ namespace MyFirstUnitTestProject.Helpers
         {
             _appDbContext = dbContext;
         }
-        public void AddProduct()
+        public bool AddProduct(Products products)
         {
-            throw new NotImplementedException();
+            return true;
         }
 
         public Products GetProduct(int id)

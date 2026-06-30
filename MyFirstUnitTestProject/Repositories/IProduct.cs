@@ -4,7 +4,7 @@ namespace MyFirstUnitTestProject.Repositories
 {
     public interface IProduct
     {
-        void AddProduct();
+        bool AddProduct(Products pro);
 
         Products GetProduct(int id);
 
